@@ -1,2 +1,2 @@
-# IoT-AI-ML
-IoT, Artificial Intelligence and Machine Learning Repository
+# Smart-Shelf
+This project is an integration of IoT, Artificial Intelligence and Machine Learning.
